@@ -1,0 +1,1 @@
+ANNOTATIONS_PATH = '../../resources/mirdata'
